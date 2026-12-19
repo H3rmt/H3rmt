@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Enrico Stemmer&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 638, Total Commits  (last year) : 1295, Total PRs: 402, Total Issues: 147, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 638, Total Commits  (last year) : 1297, Total PRs: 402, Total Issues: 147, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.952562785431951;
+        stroke-dashoffset: 13.031658825683119;
       }
     }
   
